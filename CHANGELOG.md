@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.5](https://github.com/misterbisson/timebuddy-incident-investigator/compare/v0.13.4...v0.13.5) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#340](https://github.com/misterbisson/timebuddy-incident-investigator/issues/340)) ([8b82d48](https://github.com/misterbisson/timebuddy-incident-investigator/commit/8b82d481f42bea01d36e8f9d3efb33fe1ba6012b))
+* **deps:** bump the minor-and-patch group across 1 directory with 4 updates ([#339](https://github.com/misterbisson/timebuddy-incident-investigator/issues/339)) ([7fa041e](https://github.com/misterbisson/timebuddy-incident-investigator/commit/7fa041eb9ba5e5d98771be1437b8bb463dbdc573))
+
 ## [0.13.4](https://github.com/misterbisson/timebuddy-incident-investigator/compare/v0.13.3...v0.13.4) (2026-11-23)
 
 
