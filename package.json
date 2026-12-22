@@ -36,15 +36,15 @@
   "dependencies": {
     "@liquescent/log-correlator-core": "0.0.7",
     "@liquescent/log-correlator-query-parser": "0.0.7",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "undici": "^8.14.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@conventional-commits/parser": "^0.4.1",
-    "@types/node": "^26.6.11",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
