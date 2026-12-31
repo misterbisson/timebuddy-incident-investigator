@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.13.6](https://github.com/misterbisson/timebuddy-incident-investigator/compare/v0.13.5...v0.13.6) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** bump hono from 4.13.18 to 4.13.28 ([#344](https://github.com/misterbisson/timebuddy-incident-investigator/issues/344)) ([591148b](https://github.com/misterbisson/timebuddy-incident-investigator/commit/591148bf8ac61fc6a80f244ed1b74b47be31b045))
+* **deps:** bump js-yaml from 4.3.2 to 4.3.3 ([#346](https://github.com/misterbisson/timebuddy-incident-investigator/issues/346)) ([24f96a8](https://github.com/misterbisson/timebuddy-incident-investigator/commit/24f96a8169e617a53e913a75399aa60a49f489dc))
+* **deps:** bump the minor-and-patch group across 1 directory with 5 updates ([#343](https://github.com/misterbisson/timebuddy-incident-investigator/issues/343)) ([bcfbcf0](https://github.com/misterbisson/timebuddy-incident-investigator/commit/bcfbcf0c3173407f0935a3f1f63dcd50d8e58b74))
+
 ## [0.13.5](https://github.com/misterbisson/timebuddy-incident-investigator/compare/v0.13.4...v0.13.5) (2026-12-13)
 
 
