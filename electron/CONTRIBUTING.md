@@ -254,6 +254,17 @@ correctly ([#228](https://github.com/misterbisson/timebuddy-incident-investigato
 was that twin). If `electron/` ever gets its own lockfile, this inverts and a second entry
 becomes right.
 
+The root `package.json` has an `overrides` block for `tar`, `node-gyp` and `minimatch`.
+electron-builder 26 pins them to majors whose advisories are fixed only in the next major,
+and [won't move](https://github.com/electron-userland/electron-builder/issues/10683)
+because v26 still supports Node versions that `tar` 8 dropped, so Dependabot can't raise
+those bumps itself. They are build tooling and never ship in the app. Two things to know
+before editing the block: the keys are scoped by range on purpose (`@electron/asar` 3.x
+needs `minimatch` 3.x and breaks on 11), and `node-gyp` has to move together with `tar`
+because 12.x uses the stream API that `tar` 8 removed. Delete the `tar` and `minimatch`
+entries when electron-builder 27 is adopted, and the `node-gyp` one once
+`@electron/rebuild` asks for 13.
+
 **macOS builds are Apple Developer ID signed and notarized** (electron-builder native
 signing via `CSC_LINK` + `mac.notarize`), so downloaded builds open without a Gatekeeper
 block — see [`SIGNING.md`](SIGNING.md) for the full setup, the required secrets, and the
